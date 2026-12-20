@@ -1,0 +1,10 @@
+# Không đẩy các file dữ liệu thô lên GitHub
+*.csv
+*.xlsx
+
+# File tạm của Microsoft Office & hệ điều hành
+~$*.docx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+desktop.ini
